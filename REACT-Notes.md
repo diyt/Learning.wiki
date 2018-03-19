@@ -12,3 +12,4 @@
     ```
     3. **States updates are merged**. When you call setState(), React merges the object you provide into the current state.
 - **The data flows down**. Neither parent nor child components should know or care whether a certain component is stateful or stateless
+- When writing lists in JSX, you need to specify a unique key for each list element. **Remember that keys only make sense in the context of the surrounding array.(elements inside the map() call need keys.)**
